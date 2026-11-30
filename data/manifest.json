@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.23.0209",
-  "updated_at": "2026-11-23T02:09:36.828232+00:00",
+  "version": "2026.11.30.0306",
+  "updated_at": "2026-11-30T03:06:33.767322+00:00",
   "counts": {
     "plugins": 66,
     "websites": 124,
@@ -8,7 +8,7 @@
     "total": 232
   },
   "last_run": {
-    "started_at": "2026-11-23T02:03:14.656068+00:00",
+    "started_at": "2026-11-30T03:00:28.353169+00:00",
     "mode": "full",
     "added_by_profession": {
       "programmer": 0,
